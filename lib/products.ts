@@ -1,0 +1,193 @@
+export interface Product {
+  id: string;
+  name: string;
+  price: number;
+  category: "Women" | "Men" | "Accessories";
+  description: string;
+  sizes: string[];
+  colors: string[];
+  images: string[];
+}
+
+export const products: Product[] = [
+  {
+    id: "1",
+    name: "Obsidian Wool Coat",
+    price: 890,
+    category: "Women",
+    description: "A structured oversized coat in premium merino wool. Draped with architectural precision, it commands every room.",
+    sizes: ["XS", "S", "M", "L", "XL"],
+    colors: ["Black", "Cream", "Camel"],
+    images: [
+      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80",
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&q=80",
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=80",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    ],
+  },
+  {
+    id: "2",
+    name: "Silk Fluid Trousers",
+    price: 420,
+    category: "Women",
+    description: "Weightless silk charmeuse trousers with a relaxed wide leg. Fluid, effortless, undeniably luxurious.",
+    sizes: ["XS", "S", "M", "L", "XL"],
+    colors: ["Ivory", "Noir", "Blush"],
+    images: [
+      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&q=80",
+      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
+      "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=800&q=80",
+    ],
+  },
+  {
+    id: "3",
+    name: "Cashmere Draped Blazer",
+    price: 650,
+    category: "Women",
+    description: "Single-button cashmere blazer with an asymmetric drape. The intersection of power and elegance.",
+    sizes: ["XS", "S", "M", "L"],
+    colors: ["Taupe", "Black", "White"],
+    images: [
+      "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=800&q=80",
+      "https://images.unsplash.com/photo-1564859228273-274232fdb516?w=800&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=800&q=80",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800&q=80",
+    ],
+  },
+  {
+    id: "4",
+    name: "Structured Leather Jacket",
+    price: 1200,
+    category: "Women",
+    description: "Full-grain Italian leather moto jacket with brass hardware. An artifact, not just outerwear.",
+    sizes: ["XS", "S", "M", "L", "XL"],
+    colors: ["Black", "Cognac"],
+    images: [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=800&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=800&q=80",
+      "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?w=800&q=80",
+    ],
+  },
+  {
+    id: "5",
+    name: "Linen Tailored Trousers",
+    price: 340,
+    category: "Men",
+    description: "Relaxed linen trousers with a mid-rise. Pressed sharp, worn loose — the MAISON paradox.",
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    colors: ["Sand", "Black", "Navy"],
+    images: [
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=800&q=80",
+      "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=800&q=80",
+      "https://images.unsplash.com/photo-1507680434567-5739c80be1ac?w=800&q=80",
+      "https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=800&q=80",
+    ],
+  },
+  {
+    id: "6",
+    name: "Merino Turtleneck",
+    price: 280,
+    category: "Men",
+    description: "Superfine merino ribbed turtleneck. Minimal. Refined. The backbone of every wardrobe.",
+    sizes: ["S", "M", "L", "XL"],
+    colors: ["Charcoal", "Cream", "Black"],
+    images: [
+      "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800&q=80",
+      "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=800&q=80",
+      "https://images.unsplash.com/photo-1560243563-062bfc001d68?w=800&q=80",
+      "https://images.unsplash.com/photo-1625891925332-3fd1dc0f09b0?w=800&q=80",
+    ],
+  },
+  {
+    id: "7",
+    name: "Cotton Overshirt",
+    price: 320,
+    category: "Men",
+    description: "Boxy cotton poplin overshirt with a dropped shoulder. Worn open as a layer or buttoned as a statement.",
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    colors: ["White", "Black", "Olive"],
+    images: [
+      "https://images.unsplash.com/photo-1550995694-3bde5f8de9ba?w=800&q=80",
+      "https://images.unsplash.com/photo-1503342394128-c104d54dba01?w=800&q=80",
+      "https://images.unsplash.com/photo-1543087903-1ac2ec7aa8c5?w=800&q=80",
+      "https://images.unsplash.com/photo-1516826957135-700dedea698c?w=800&q=80",
+    ],
+  },
+  {
+    id: "8",
+    name: "Technical Field Jacket",
+    price: 780,
+    category: "Men",
+    description: "Water-resistant technical jacket with clean lines. Performance engineered into luxury silhouette.",
+    sizes: ["S", "M", "L", "XL"],
+    colors: ["Olive", "Black", "Stone"],
+    images: [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+      "https://images.unsplash.com/photo-1608234807905-4466023792f5?w=800&q=80",
+      "https://images.unsplash.com/photo-1604644401890-0bd678c83788?w=800&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80",
+    ],
+  },
+  {
+    id: "9",
+    name: "Lambskin Mini Bag",
+    price: 560,
+    category: "Accessories",
+    description: "Quilted lambskin mini bag with a gold chain. Compact, iconic, endlessly elegant.",
+    sizes: ["One Size"],
+    colors: ["Black", "White", "Cognac"],
+    images: [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=800&q=80",
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?w=800&q=80",
+    ],
+  },
+  {
+    id: "10",
+    name: "Acetate Sunglasses",
+    price: 290,
+    category: "Accessories",
+    description: "Oversized acetate frames with mineral glass lenses. The lens through which MAISON sees the world.",
+    sizes: ["One Size"],
+    colors: ["Tortoise", "Black", "Clear"],
+    images: [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&q=80",
+      "https://images.unsplash.com/photo-1473496169904-658ba7574b0d?w=800&q=80",
+      "https://images.unsplash.com/photo-1559526324-593bc073d938?w=800&q=80",
+      "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=80",
+    ],
+  },
+  {
+    id: "11",
+    name: "Cashmere Ribbed Scarf",
+    price: 195,
+    category: "Accessories",
+    description: "Extra-long cashmere scarf in a classic rib. Soft enough to forget you're wearing it.",
+    sizes: ["One Size"],
+    colors: ["Camel", "Black", "Grey", "Ivory"],
+    images: [
+      "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=800&q=80",
+      "https://images.unsplash.com/photo-1464688756818-9e3ec30e0516?w=800&q=80",
+      "https://images.unsplash.com/photo-1550639525-c97d455acf70?w=800&q=80",
+      "https://images.unsplash.com/photo-1510629047658-61f32b9e1f60?w=800&q=80",
+    ],
+  },
+  {
+    id: "12",
+    name: "Chelsea Leather Boots",
+    price: 720,
+    category: "Accessories",
+    description: "Pull-on Chelsea boots in full-grain calf leather. Classic form, obsessive construction.",
+    sizes: ["36", "37", "38", "39", "40", "41", "42"],
+    colors: ["Black", "Dark Brown"],
+    images: [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80",
+      "https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=800&q=80",
+      "https://images.unsplash.com/photo-1531310197839-ccf54634509e?w=800&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+    ],
+  },
+];
